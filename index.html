@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DEMON X — Unleash the Beast</title>
+  <!-- Google Fonts for premium typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@500;700;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Premium Cyberpunk System Preloader -->
+  <div id="preloader" class="preloader">
+    <div class="loader-content">
+      <div class="loader-glitch-wrapper">
+        <h1 class="loader-title" data-text="DEMON X">DEMON X</h1>
+      </div>
+      
+      <!-- Radial Progress Circle -->
+      <div class="spinner-container">
+        <svg class="progress-ring" width="160" height="160">
+          <circle class="progress-ring-track" stroke="rgba(255, 255, 255, 0.05)" stroke-width="4" fill="transparent" r="72" cx="80" cy="80" />
+          <circle class="progress-ring-circle" stroke="url(#cyan-grad)" stroke-dasharray="452.38" stroke-dashoffset="452.38" stroke-width="6" stroke-linecap="round" fill="transparent" r="72" cx="80" cy="80" />
+          <defs>
+            <linearGradient id="cyan-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#00f0ff" />
+              <stop offset="100%" stop-color="#0066ff" />
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="loader-percentage">00%</div>
+      </div>
+      
+      <div class="loader-status">CHARGING BEAST CORES...</div>
+      
+      <!-- Futuristic Terminal Logs -->
+      <div class="loader-terminal-container">
+        <div class="loader-log" id="loader-log"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header Section -->
+  <header class="header">
+    <div class="header-container">
+      <a href="#" class="logo">DEMON <span class="logo-accent">X</span></a>
+      <nav class="nav">
+        <a href="#architecture" class="nav-link">Performance</a>
+        <a href="#specs" class="nav-link">Specs</a>
+      </nav>
+      <div class="header-actions">
+        <a href="#architecture" class="btn-preorder">Pre-order</a>
+      </div>
+      <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Showcase App Container -->
+  <main id="app-container">
+    
+    <!-- Hero Scroll-Scrub Container (Kept clean scroll sequence) -->
+    <section id="overview" class="hero-scroll-container">
+      <div class="hero-sticky-container">
+        <canvas id="hero-canvas"></canvas>
+        
+        <!-- Canvas Overlay Vignette & Grid Backdrop for Sci-Fi aesthetic -->
+        <div class="hero-overlay-grid"></div>
+        <div class="hero-vignette"></div>
+      </div>
+    </section>
+
+    <!-- Core Architecture Grid Section -->
+    <section id="architecture" class="section-padding content-section">
+      <div class="section-header container text-left">
+        <h2 class="section-title">CORE ARCHITECTURE</h2>
+        <p class="section-subtitle">Raw computational supremacy housed within a rigid, tactical framework.</p>
+      </div>
+
+      <div class="architecture-grid container">
+        <!-- Card 1: GPU (Wide) -->
+        <div class="arch-card card-gpu">
+          <div class="card-border-glow"></div>
+          <div class="card-content">
+            <span class="arch-tag">GPU OVERRIDE</span>
+            <h3 class="arch-title">RTX 4090 Graphics</h3>
+            <p class="arch-desc">Unrestricted power limits. Hardware ray tracing. Frame generation engineered for maximum tactical advantage.</p>
+          </div>
+          <div class="gpu-silicon-schematic"></div>
+        </div>
+
+        <!-- Card 2: CPU (Square) -->
+        <div class="arch-card card-cpu">
+          <div class="card-border-glow"></div>
+          <div class="card-content">
+            <div class="arch-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 15h3M1 9h3M1 15h3"/></svg>
+            </div>
+            <span class="arch-tag">CENTRAL PROCESSOR</span>
+            <h3 class="arch-title">Intel Core i9</h3>
+            <p class="arch-desc">14th Gen. 24 Cores. Unyielding multi-threaded dominance.</p>
+          </div>
+          <div class="card-status-dots">
+            <span class="dot active"></span>
+            <span class="dot inactive"></span>
+          </div>
+        </div>
+
+        <!-- Card 3: RAM (Square) -->
+        <div class="arch-card card-ram">
+          <div class="card-border-glow"></div>
+          <div class="card-content">
+            <div class="arch-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <span class="arch-tag">SYSTEM MEMORY</span>
+            <h3 class="arch-title">32GB DDR5 RAM</h3>
+            <div class="progress-bar-container">
+              <div class="progress-bar-fill" style="width: 75%;"></div>
+            </div>
+          </div>
+          <span class="card-badge">OPTIMAL</span>
+        </div>
+
+        <!-- Card 4: SSD (Wide) -->
+        <div class="arch-card card-ssd">
+          <div class="card-border-glow"></div>
+          <div class="card-content">
+            <span class="arch-tag">STORAGE MATRIX</span>
+            <h3 class="arch-title">PCIe Gen 4 NVMe SSD</h3>
+            <div class="ssd-specs">
+              <div class="ssd-spec-item">
+                <span class="ssd-label">READ</span>
+                <span class="ssd-value text-cyan">7400 MB/s</span>
+              </div>
+              <div class="ssd-spec-item">
+                <span class="ssd-label">WRITE</span>
+                <span class="ssd-value text-cyan">6800 MB/s</span>
+              </div>
+            </div>
+          </div>
+          <div class="ssd-watermark">2TB</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Technical Specs Selector -->
+    <section id="specs" class="section-padding content-section alt-bg">
+      <div class="section-header container">
+        <span class="section-tag line-cyan">SPECIFICATIONS</span>
+        <h2 class="section-title">DETAILED TECH SPECS</h2>
+        <p class="section-subtitle">Take a deeper look at the underlying tech details that define the Demon X's high-speed gaming capabilities.</p>
+      </div>
+
+      <div class="specs-tab-container container">
+        <div class="specs-tabs">
+          <button class="spec-tab-btn active" data-spec="cpu">Processor</button>
+          <button class="spec-tab-btn" data-spec="gpu">Graphics</button>
+          <button class="spec-tab-btn" data-spec="thermal">Thermals</button>
+          <button class="spec-tab-btn" data-spec="display">Display</button>
+        </div>
+
+        <div class="spec-display-box" id="spec-box">
+          <!-- Dynamic Content Loaded here via Javascript -->
+          <div class="spec-detail-grid">
+            <div class="spec-detail-info">
+              <h3>Intel® Core™ i9-14900HX</h3>
+              <p class="spec-detail-desc">Designed to execute tasks in record times, utilizing smart core distribution to maximize system resources.</p>
+              <table class="spec-table">
+                <tr>
+                  <td>Architecture</td>
+                  <td>Raptor Lake Refresh (10nm)</td>
+                </tr>
+                <tr>
+                  <td>Cores / Threads</td>
+                  <td>24 Cores / 32 Threads</td>
+                </tr>
+                <tr>
+                  <td>Clock Speed</td>
+                  <td>2.2 GHz Base | 5.8 GHz Boost</td>
+                </tr>
+                <tr>
+                  <td>L3 Cache</td>
+                  <td>36 MB</td>
+                </tr>
+              </table>
+            </div>
+            <div class="spec-detail-visual">
+              <div class="processor-chip-art">
+                <div class="chip-core">Intel i9</div>
+                <div class="chip-glowing-ring"></div>
+                <div class="chip-pin-lines"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="footer-top container">
+      <div class="footer-brand">
+        <a href="#" class="logo">DEMON <span class="logo-accent">X</span></a>
+        <p class="brand-desc">Engineered for absolute dominance. The stealth chassis hides an apex predator of computing power. No compromises.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Twitter">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="YouTube">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.163c-.272-1.015-1.07-1.813-2.085-2.086C19.578 3.5 12 3.5 12 3.5s-7.578 0-9.413.577C1.572 4.35 1.04 5.148.767 6.163.188 7.998.188 12 .188 12s0 4.002.579 5.837c.272 1.015 1.07 1.813 2.085 2.086C4.422 20.5 12 20.5 12 20.5s7.578 0 9.412-.577c1.016-.273 1.814-1.071 2.085-2.086.578-1.835.578-5.837.578-5.837s0-4.002-.578-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links-grid">
+        <div class="footer-links-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Support</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Warranty</a></li>
+            <li><a href="#">Retailers</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom container">
+      <div class="footer-copy">
+        &copy; 2024 LENOVO PERFORMANCE LABS. ALL RIGHTS RESERVED.
+      </div>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
