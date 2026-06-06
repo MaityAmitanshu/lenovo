@@ -4,7 +4,7 @@
   "description": "Premium Lenovo LOQ scroll-driven product animation showcase",
   "scripts": {
     "dev": "vite --host",
-    "build": "vite build",
+    "build": "node build.js",
     "preview": "vite preview"
   },
   "devDependencies": {
